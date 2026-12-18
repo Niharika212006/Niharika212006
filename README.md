@@ -10,6 +10,10 @@
 
 **Engineering intelligence. Building what matters.**
 
+[![MachIntel ROC-AUC](https://img.shields.io/badge/MachIntel_ROC--AUC-0.9611-2563EB?style=for-the-badge)](https://github.com/Niharika212006/MachIntel-Predictive-Maintenance)
+[![MachIntel Tests](https://img.shields.io/badge/MachIntel_Tests-21%2F21_passing-16A34A?style=for-the-badge)](https://github.com/Niharika212006/MachIntel-Predictive-Maintenance)
+[![MachIntel E2E](https://img.shields.io/badge/MachIntel_E2E-511_predictions_verified-7C3AED?style=for-the-badge)](https://github.com/Niharika212006/MachIntel-Predictive-Maintenance)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://kuruva-niharika-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-niharika-/)
 [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pillu.212006@gmail.com)
@@ -31,7 +35,19 @@ I build end-to-end machine learning pipelines, retrieval-augmented generation (R
 
 ## Featured Projects
 
-### 01 · K Niharika
+### 01 · MachIntel — Predictive Maintenance & Equipment Health Monitoring
+
+An end-to-end industrial equipment monitoring demo combining a calibrated failure-risk ML pipeline, FastAPI + SQLite backend, C# WinForms desktop client and Chart.js dashboard. On its held-out test set, the model achieved **0.9611 ROC-AUC**; project checks report **21 passing tests** and **511 predictions persisted across a restart**. Uses synthetic data and is for demonstration, not certified industrial safety advice.
+
+![C# .NET](https://img.shields.io/badge/C%23_.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+[Source](https://github.com/Niharika212006/MachIntel-Predictive-Maintenance)
+
+### 02 · K Niharika
 
 **Personal engineering portfolio** — A production-style portfolio presenting my experience, projects, skills, education and verified certificates.
 
@@ -42,7 +58,7 @@ I build end-to-end machine learning pipelines, retrieval-augmented generation (R
 
 [Source](https://github.com/Niharika212006/kuruva-niharika-portfolio) · [Live portfolio](https://kuruva-niharika-portfolio.vercel.app)
 
-### 02 · AI-Powered Resume Analyzer & Job Match System
+### 03 · AI-Powered Resume Analyzer & Job Match System
 
 An end-to-end application for PDF/DOCX resume processing, target-role ATS analysis, job-description matching, skill-gap detection and downloadable feedback reports. It uses Groq for structured analysis and provides application-generated ATS estimates.
 
@@ -54,7 +70,7 @@ An end-to-end application for PDF/DOCX resume processing, target-role ATS analys
 
 [Source](https://github.com/Niharika212006/ai-resume-analyzer) · [Live demo](https://ai-resume-analyzer-seven-amber-32.vercel.app)
 
-### 03 · College Event Web Announcement Portal
+### 04 · College Event Web Announcement Portal
 
 A Vue 3 and TypeScript campus portal foundation built with Vite. The current repository contains the application scaffold and Vite/Vue starter structure.
 
@@ -64,7 +80,7 @@ A Vue 3 and TypeScript campus portal foundation built with Vite. The current rep
 
 [Source](https://github.com/Niharika212006/college-event-management-web)
 
-### 04 · RealEstateChain
+### 05 · RealEstateChain
 
 **RealEstateChain — Tokenized Land Ownership System** — A blockchain-oriented property records concept for transparent land ownership, transfer workflows and plot information. The repository includes an HTML-based interface with Web3 and Leaflet integrations.
 
@@ -74,7 +90,7 @@ A Vue 3 and TypeScript campus portal foundation built with Vite. The current rep
 
 [Source](https://github.com/Niharika212006/realestatechain-tokenized-land-ownership-system)
 
-### 05 · CareAI
+### 06 · CareAI
 
 **Enterprise AI-powered healthcare SaaS platform** — A collaborative five-role academic platform for appointments, prescriptions, laboratory workflows, pharmacy operations and role-scoped AI document assistance.
 
